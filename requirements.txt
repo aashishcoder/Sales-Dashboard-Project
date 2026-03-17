@@ -1,0 +1,6 @@
+streamlit>=1.55.0
+plotly>=6.6.0
+pandas>=2.3.3
+sqlite3
+kagglehub>=1.0.0
+numpy>=2.4.3
